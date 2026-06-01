@@ -599,7 +599,7 @@ function ContactSection() {
                   fontWeight: 700,
                 }}
               >
-                +48 123 123 123
+                +48 606 719 077
               </a>
             </div>
 
