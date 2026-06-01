@@ -326,9 +326,9 @@ function HeroContactCard() {
           <span>+48 606 719 077</span>
         </a>
 
-        <a href="mailto:kontakt@dzialki-koszarawy.pl" style={heroContactItemStyle}>
+        <a href="mailto:marcel.pieczykolan@icloud.com" style={heroContactItemStyle}>
           <MailIcon />
-          <span>kontakt@dzialki-koszarawy.pl</span>
+          <span>marcel.pieczykolan@icloud.com</span>
         </a>
 
         <div style={heroContactItemStyle}>
@@ -615,7 +615,7 @@ function ContactSection() {
             >
               <div style={{ fontSize: "13px", color: "#6b7280" }}>E-mail</div>
               <a
-                href="mailto:kontakt@dzialki-koszarawy.pl"
+                href="mailto:marcel.pieczykolan@icloud.com"
                 style={{
                   textDecoration: "none",
                   color: "#111827",
@@ -626,7 +626,7 @@ function ContactSection() {
                   width: "100%",
                 }}
               >
-                kontakt@dzialki-koszarawy.pl
+                marcel.pieczykolan@icloud.com
               </a>
             </div>
 
